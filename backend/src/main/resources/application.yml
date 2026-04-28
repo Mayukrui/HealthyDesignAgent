@@ -1,0 +1,14 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: healthy-design-agent
+
+healthy-design:
+  llm:
+    provider: mock
+    claude:
+      model: claude-3-5-sonnet-latest
+      api-key: ${ANTHROPIC_API_KEY:}
+
